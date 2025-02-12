@@ -17,8 +17,6 @@ build/
 coverage/
 
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # Next.js build output
@@ -34,7 +32,6 @@ coverage/
 Thumbs.db
 
 # VS Code settings
-.vscode/
 
 # IDEs and Editors
 .idea/
@@ -52,3 +49,7 @@ coverage/
 
 # TypeScript
 *.tsbuildinfo
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
